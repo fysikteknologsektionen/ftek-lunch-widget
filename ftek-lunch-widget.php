@@ -64,7 +64,7 @@ class ChalmersLunchWidget extends WP_Widget {
     // Some WP fluff
     echo $args['before_widget'];
     $title = apply_filters( 'widget_title', $title);
-    echo $args['before_title'] . '<a href="https://chalmerskonferens.se/lunchmenyer-johanneberg-2/" target="_blank" class="no-external">' . $title .'</a>'. $args['after_title'];
+    echo $args['before_title'] . '<a href="https://chalmerskonferens.se/ata/johanneberg/" target="_blank" class="no-external">' . $title .'</a>'. $args['after_title'];
     
     echo '<div id="lunch-menu-day">';
     echo '<button class="button" data-action="prev">&laquo;</button>';
